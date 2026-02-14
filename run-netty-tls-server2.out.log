@@ -1,0 +1,32 @@
+10:35:21.480 [main] INFO  com.example.asyncnet.demo.DemoConfigUtil - TLS mode=SERVER_AUTH
+10:35:21.666 [main] DEBUG io.netty.handler.ssl.OpenSsl - netty-tcnative not in the classpath; OpenSslEngine will be unavailable.
+10:35:21.767 [main] DEBUG io.netty.handler.ssl.JdkSslContext - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+10:35:21.767 [main] DEBUG io.netty.handler.ssl.JdkSslContext - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+10:35:21.790 [main] DEBUG io.netty.handler.ssl.BouncyCastlePemReader - Cannot load Bouncy Castle provider
+java.lang.ClassNotFoundException: org.bouncycastle.jce.provider.BouncyCastleProvider
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at java.base/java.lang.Class.forName0(Native Method)
+	at java.base/java.lang.Class.forName(Class.java:534)
+	at java.base/java.lang.Class.forName(Class.java:513)
+	at io.netty.handler.ssl.BouncyCastlePemReader$1.run(BouncyCastlePemReader.java:80)
+	at io.netty.handler.ssl.BouncyCastlePemReader$1.run(BouncyCastlePemReader.java:73)
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:319)
+	at io.netty.handler.ssl.BouncyCastlePemReader.tryLoading(BouncyCastlePemReader.java:73)
+	at io.netty.handler.ssl.BouncyCastlePemReader.isAvailable(BouncyCastlePemReader.java:60)
+	at io.netty.handler.ssl.SslContext.toPrivateKey(SslContext.java:1198)
+	at io.netty.handler.ssl.JdkSslServerContext.checkIfWrappingTrustManagerIsSupported(JdkSslServerContext.java:83)
+	at io.netty.handler.ssl.JdkSslServerContext.<clinit>(JdkSslServerContext.java:66)
+	at io.netty.handler.ssl.SslContext.newServerContextInternal(SslContext.java:478)
+	at io.netty.handler.ssl.SslContextBuilder.build(SslContextBuilder.java:643)
+	at com.example.asyncnet.tls.TlsSupport.nettyServerContext(TlsSupport.java:81)
+	at com.example.asyncnet.netty.NettyAsyncServer.<init>(NettyAsyncServer.java:44)
+	at com.example.asyncnet.demo.NettyServerMain.main(NettyServerMain.java:23)
+10:35:21.976 [main] INFO  com.example.asyncnet.netty.NettyAsyncServer - Netty server started on port 19191
+10:35:21.977 [main] INFO  com.example.asyncnet.demo.NettyServerMain - Netty echo server ready on port 19191
+10:35:21.977 [main] INFO  com.example.asyncnet.demo.NettyServerMain - Server will auto-stop in 8 sec
+10:35:23.419 [nioEventLoopGroup-3-1] INFO  com.example.asyncnet.netty.NettyAsyncServer - Netty TLS handshake success: /127.0.0.1:11762
+10:35:23.422 [nioEventLoopGroup-3-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0xcda4ec13, L:/127.0.0.1:19191 - R:/127.0.0.1:11762] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+10:35:32.033 [main] INFO  com.example.asyncnet.netty.NettyAsyncServer - Netty server stopped. workerTerminated=true, bossTerminated=true
+10:35:33.029 [Thread-0] INFO  com.example.asyncnet.netty.NettyAsyncServer - Netty server stopped. workerTerminated=true, bossTerminated=true

@@ -1,0 +1,6 @@
+10:34:07.532 [main] INFO  com.example.asyncnet.demo.DemoConfigUtil - TLS mode=NONE
+10:34:07.688 [main] INFO  com.example.asyncnet.netty.NettyAsyncServer - Netty server started on port 19090
+10:34:07.689 [main] INFO  com.example.asyncnet.demo.NettyServerMain - Netty echo server ready on port 19090
+10:34:07.690 [main] INFO  com.example.asyncnet.demo.NettyServerMain - Server will auto-stop in 8 sec
+10:34:17.766 [main] INFO  com.example.asyncnet.netty.NettyAsyncServer - Netty server stopped. workerTerminated=true, bossTerminated=true
+10:34:18.740 [Thread-0] INFO  com.example.asyncnet.netty.NettyAsyncServer - Netty server stopped. workerTerminated=true, bossTerminated=true

@@ -1,0 +1,3 @@
+11:41:58.587 [main] INFO  com.example.asyncnet.demo.DemoConfigUtil - TLS mode=NONE
+11:41:58.731 [main] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA server started on port 19091
+11:41:58.732 [main] INFO  com.example.asyncnet.demo.MinaServerMain - MINA echo server ready on port 19091

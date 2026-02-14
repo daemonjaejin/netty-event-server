@@ -1,0 +1,6 @@
+10:34:26.032 [main] INFO  com.example.asyncnet.demo.DemoConfigUtil - TLS mode=NONE
+10:34:26.127 [main] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA server started on port 19091
+10:34:26.128 [main] INFO  com.example.asyncnet.demo.MinaServerMain - MINA echo server ready on port 19091
+10:34:26.129 [main] INFO  com.example.asyncnet.demo.MinaServerMain - Server will auto-stop in 8 sec
+10:34:34.139 [main] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA server stopped. managedSessionsBeforeDispose=0
+10:34:34.153 [Thread-0] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA server stopped. managedSessionsBeforeDispose=0

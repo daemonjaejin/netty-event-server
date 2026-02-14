@@ -1,0 +1,7 @@
+[2m오후 12:06:44[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/logs/stream?transport=netty&host=127.0.0.1&port=19090&tls=true&mtls=true[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:217:20)
+[2m오후 3:17:09[22m [31m[1m[vite][22m[39m [31mhttp proxy error: /api/logs/stream?transport=netty&host=127.0.0.1&port=19090&tls=false&mtls=false[39m
+Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:217:20)
+^C^C

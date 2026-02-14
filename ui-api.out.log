@@ -1,0 +1,305 @@
+[INFO] UI API server started on :8080
+12:07:00.788 [pool-1-thread-1] DEBUG io.netty.handler.ssl.OpenSsl - netty-tcnative not in the classpath; OpenSslEngine will be unavailable.
+12:07:00.875 [pool-1-thread-1] DEBUG io.netty.handler.ssl.JdkSslContext - Default protocols (JDK): [TLSv1.3, TLSv1.2] 
+12:07:00.875 [pool-1-thread-1] DEBUG io.netty.handler.ssl.JdkSslContext - Default cipher suites (JDK): [TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256, TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384, TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA, TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA, TLS_RSA_WITH_AES_128_GCM_SHA256, TLS_RSA_WITH_AES_128_CBC_SHA, TLS_RSA_WITH_AES_256_CBC_SHA, TLS_AES_128_GCM_SHA256, TLS_AES_256_GCM_SHA384]
+12:07:01.055 [nioEventLoopGroup-2-1] ERROR com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake failed: 127.0.0.1:19090
+java.nio.channels.ClosedChannelException: null
+	at io.netty.handler.ssl.SslHandler.channelInactive(SslHandler.java:1162)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:303)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1352)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:301)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:850)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe$7.run(AbstractChannel.java:811)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:166)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:472)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:566)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+	Suppressed: io.netty.handler.ssl.StacklessSSLHandshakeException: Connection closed while SSL/TLS handshake was in progress
+		at io.netty.handler.ssl.SslHandler.channelInactive(Unknown Source)
+[ERROR] Connect failed: TLS handshake failed
+12:07:15.143 [pool-1-thread-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=false
+[INFO] SEND: hello-after-fix
+[INFO] RECV: ECHO:hello-after-fix
+12:07:17.226 [pool-1-thread-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:07:39.631 [nioEventLoopGroup-4-1] ERROR com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake failed: 127.0.0.1:19090
+java.nio.channels.ClosedChannelException: null
+	at io.netty.handler.ssl.SslHandler.channelInactive(SslHandler.java:1162)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:303)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1352)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:301)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:850)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe$7.run(AbstractChannel.java:811)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:166)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:472)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:566)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+	Suppressed: io.netty.handler.ssl.StacklessSSLHandshakeException: Connection closed while SSL/TLS handshake was in progress
+		at io.netty.handler.ssl.SslHandler.channelInactive(Unknown Source)
+[ERROR] Connect failed: TLS handshake failed
+12:07:47.766 [pool-1-thread-2] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=false
+[INFO] SEND: hello
+[INFO] RECV: ECHO:hello
+12:07:58.516 [pool-1-thread-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+12:07:58.533 [pool-1-thread-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=false
+[INFO] SEND: hello
+[INFO] RECV: ECHO:hello
+12:09:26.200 [nioEventLoopGroup-6-1] ERROR com.example.asyncnet.netty.NettyAsyncClient - Client pipeline error
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:255)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:356)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+12:09:48.622 [pool-1-thread-4] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+12:09:48.765 [nioEventLoopGroup-7-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:09:48.766 [pool-1-thread-4] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=true
+12:09:48.772 [nioEventLoopGroup-7-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0xa14ba799, L:/127.0.0.1:13027 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+[INFO] SEND: hello-mtls
+[INFO] RECV: ECHO:hello-mtls
+12:09:50.844 [pool-1-thread-4] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:17:33.175 [nioEventLoopGroup-8-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:17:33.184 [pool-1-thread-5] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+12:17:33.184 [nioEventLoopGroup-8-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0x61f35b1a, L:/127.0.0.1:8061 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=true
+[INFO] SEND: hello
+[INFO] RECV: ECHO:hello
+12:17:40.211 [pool-1-thread-6] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:17:40.986 [nioEventLoopGroup-9-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:17:40.986 [pool-1-thread-6] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+12:17:40.986 [nioEventLoopGroup-9-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0x56ae6ff5, L:/127.0.0.1:8086 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=false
+12:17:40.991 [nioEventLoopGroup-9-1] ERROR com.example.asyncnet.netty.NettyAsyncClient - Client pipeline error
+io.netty.handler.codec.DecoderException: javax.net.ssl.SSLHandshakeException: Received fatal alert: bad_certificate
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:500)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: javax.net.ssl.SSLHandshakeException: Received fatal alert: bad_certificate
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:130)
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:117)
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:370)
+	at java.base/sun.security.ssl.Alert$AlertConsumer.consume(Alert.java:287)
+	at java.base/sun.security.ssl.TransportContext.dispatch(TransportContext.java:209)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:172)
+	at java.base/sun.security.ssl.SSLEngineImpl.decode(SSLEngineImpl.java:736)
+	at java.base/sun.security.ssl.SSLEngineImpl.readRecord(SSLEngineImpl.java:691)
+	at java.base/sun.security.ssl.SSLEngineImpl.unwrap(SSLEngineImpl.java:506)
+	at java.base/sun.security.ssl.SSLEngineImpl.unwrap(SSLEngineImpl.java:482)
+	at java.base/javax.net.ssl.SSLEngine.unwrap(SSLEngine.java:679)
+	at io.netty.handler.ssl.SslHandler$SslEngineType$3.unwrap(SslHandler.java:309)
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1473)
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1366)
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1415)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:530)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:469)
+	... 17 common frames omitted
+[INFO] SEND: hello
+[ERROR] Send failed: java.lang.IllegalStateException: channel is not connected
+12:17:54.997 [pool-1-thread-7] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:17:55.461 [pool-1-thread-7] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=true
+[INFO] SEND: hello
+[ERROR] Send failed: java.util.concurrent.TimeoutException: request timeout
+12:18:12.681 [pool-1-thread-8] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:18:13.220 [pool-1-thread-8] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=false
+[INFO] SEND: hello
+[ERROR] Send failed: java.util.concurrent.TimeoutException: request timeout
+12:18:34.481 [pool-1-thread-9] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:18:35.287 [nioEventLoopGroup-12-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:18:35.288 [pool-1-thread-9] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+12:18:35.288 [nioEventLoopGroup-12-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0x08292bf0, L:/127.0.0.1:2929 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=false
+12:18:35.290 [nioEventLoopGroup-12-1] ERROR com.example.asyncnet.netty.NettyAsyncClient - Client pipeline error
+io.netty.handler.codec.DecoderException: javax.net.ssl.SSLHandshakeException: Received fatal alert: bad_certificate
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:500)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: javax.net.ssl.SSLHandshakeException: Received fatal alert: bad_certificate
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:130)
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:117)
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:370)
+	at java.base/sun.security.ssl.Alert$AlertConsumer.consume(Alert.java:287)
+	at java.base/sun.security.ssl.TransportContext.dispatch(TransportContext.java:209)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:172)
+	at java.base/sun.security.ssl.SSLEngineImpl.decode(SSLEngineImpl.java:736)
+	at java.base/sun.security.ssl.SSLEngineImpl.readRecord(SSLEngineImpl.java:691)
+	at java.base/sun.security.ssl.SSLEngineImpl.unwrap(SSLEngineImpl.java:506)
+	at java.base/sun.security.ssl.SSLEngineImpl.unwrap(SSLEngineImpl.java:482)
+	at java.base/javax.net.ssl.SSLEngine.unwrap(SSLEngine.java:679)
+	at io.netty.handler.ssl.SslHandler$SslEngineType$3.unwrap(SslHandler.java:309)
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1473)
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1366)
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1415)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:530)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:469)
+	... 17 common frames omitted
+[INFO] SEND: hello
+[ERROR] Send failed: java.lang.IllegalStateException: channel is not connected
+12:18:42.069 [pool-1-thread-10] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:19:10.134 [pool-1-thread-10] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=false
+[INFO] SEND: probe-plain
+[ERROR] Send failed: java.util.concurrent.TimeoutException: request timeout
+12:19:17.225 [pool-1-thread-11] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:19:17.321 [nioEventLoopGroup-14-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:19:17.322 [pool-1-thread-11] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+12:19:17.322 [nioEventLoopGroup-14-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0xc2d5a896, L:/127.0.0.1:1386 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=false
+12:19:17.325 [nioEventLoopGroup-14-1] ERROR com.example.asyncnet.netty.NettyAsyncClient - Client pipeline error
+io.netty.handler.codec.DecoderException: javax.net.ssl.SSLHandshakeException: Received fatal alert: bad_certificate
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:500)
+	at io.netty.handler.codec.ByteToMessageDecoder.channelRead(ByteToMessageDecoder.java:290)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:444)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:412)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelRead(DefaultChannelPipeline.java:1357)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:440)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelRead(AbstractChannelHandlerContext.java:420)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelRead(DefaultChannelPipeline.java:868)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:166)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Caused by: javax.net.ssl.SSLHandshakeException: Received fatal alert: bad_certificate
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:130)
+	at java.base/sun.security.ssl.Alert.createSSLException(Alert.java:117)
+	at java.base/sun.security.ssl.TransportContext.fatal(TransportContext.java:370)
+	at java.base/sun.security.ssl.Alert$AlertConsumer.consume(Alert.java:287)
+	at java.base/sun.security.ssl.TransportContext.dispatch(TransportContext.java:209)
+	at java.base/sun.security.ssl.SSLTransport.decode(SSLTransport.java:172)
+	at java.base/sun.security.ssl.SSLEngineImpl.decode(SSLEngineImpl.java:736)
+	at java.base/sun.security.ssl.SSLEngineImpl.readRecord(SSLEngineImpl.java:691)
+	at java.base/sun.security.ssl.SSLEngineImpl.unwrap(SSLEngineImpl.java:506)
+	at java.base/sun.security.ssl.SSLEngineImpl.unwrap(SSLEngineImpl.java:482)
+	at java.base/javax.net.ssl.SSLEngine.unwrap(SSLEngine.java:679)
+	at io.netty.handler.ssl.SslHandler$SslEngineType$3.unwrap(SslHandler.java:309)
+	at io.netty.handler.ssl.SslHandler.unwrap(SslHandler.java:1473)
+	at io.netty.handler.ssl.SslHandler.decodeJdkCompatible(SslHandler.java:1366)
+	at io.netty.handler.ssl.SslHandler.decode(SslHandler.java:1415)
+	at io.netty.handler.codec.ByteToMessageDecoder.decodeRemovalReentryProtection(ByteToMessageDecoder.java:530)
+	at io.netty.handler.codec.ByteToMessageDecoder.callDecode(ByteToMessageDecoder.java:469)
+	... 17 common frames omitted
+[INFO] SEND: probe-tls_only
+[ERROR] Send failed: java.lang.IllegalStateException: channel is not connected
+12:19:19.367 [pool-1-thread-11] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:19:19.427 [nioEventLoopGroup-15-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:19:19.428 [nioEventLoopGroup-15-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0x144c88d4, L:/127.0.0.1:1037 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+12:19:19.428 [pool-1-thread-11] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=true
+[INFO] SEND: probe-mtls
+[INFO] RECV: ECHO:probe-mtls
+12:19:21.475 [pool-1-thread-11] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:20:29.717 [pool-1-thread-12] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=false
+[INFO] SEND: fixed-plain
+[INFO] RECV: ECHO:fixed-plain
+12:20:31.800 [pool-1-thread-13] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:20:31.920 [nioEventLoopGroup-17-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:20:31.920 [pool-1-thread-13] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+12:20:31.920 [nioEventLoopGroup-17-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0x0bccbb49, L:/127.0.0.1:4960 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=false
+[INFO] SEND: fixed-tls_only
+[INFO] RECV: ECHO:fixed-tls_only
+12:20:33.978 [pool-1-thread-13] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+12:20:34.052 [nioEventLoopGroup-18-1] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty TLS handshake success: 127.0.0.1:19090
+12:20:34.053 [pool-1-thread-13] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+12:20:34.053 [nioEventLoopGroup-18-1] DEBUG io.netty.handler.ssl.SslHandler - [id: 0x72e910ce, L:/127.0.0.1:4490 - R:/127.0.0.1:19090] HANDSHAKEN: protocol:TLSv1.3 cipher suite:TLS_AES_128_GCM_SHA256
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=true mtls=true
+[INFO] SEND: fixed-mtls
+[INFO] RECV: ECHO:fixed-mtls
+12:20:36.113 [pool-1-thread-13] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client closed. eventLoopTerminated=true
+[INFO] Disconnected
+14:05:08.243 [pool-1-thread-14] INFO  com.example.asyncnet.netty.NettyAsyncClient - Netty client connected to 127.0.0.1:19090
+[INFO] Connected transport=netty target=127.0.0.1:19090 tls=false mtls=false
+[INFO] SEND: hello
+[INFO] RECV: ECHO:hello
+15:17:08.706 [nioEventLoopGroup-19-1] ERROR com.example.asyncnet.netty.NettyAsyncClient - Client pipeline error
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:255)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:356)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)

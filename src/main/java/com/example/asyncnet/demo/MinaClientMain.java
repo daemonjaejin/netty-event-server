@@ -1,0 +1,43 @@
+package com.example.asyncnet.demo;
+
+import com.example.asyncnet.config.TlsConfig;
+import com.example.asyncnet.mina.MinaAsyncClient;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+import java.time.Duration;
+
+/**
+ * CLI entry point for one-shot MINA client send/receive demo.
+ * 단발성 MINA 클라이언트 송수신 데모를 위한 CLI 엔트리 포인트이다.
+ */
+public final class MinaClientMain {
+    private static final Logger log = LoggerFactory.getLogger(MinaClientMain.class);
+
+    private MinaClientMain() {
+    }
+
+    /**
+     * Connects to MINA server, sends one message, waits for response, then closes.
+     * MINA 서버에 연결해 메시지 하나를 보내고 응답을 기다린 뒤 종료한다.
+     *
+     * @param args [0]=host, [1]=port, [2]=message
+     * @param args [0]=호스트, [1]=포트, [2]=메시지
+     * @throws Exception when connect/send/receive fails
+     * @throws Exception 연결/전송/수신에 실패한 경우
+     */
+    public static void main(String[] args) throws Exception {
+        String host = DemoConfigUtil.strArg(args, 0, "127.0.0.1");
+        int port = DemoConfigUtil.intArg(args, 1, 19091);
+        String message = DemoConfigUtil.strArg(args, 2, "hello-mina");
+        TlsConfig tlsConfig = DemoConfigUtil.tlsFromSystemProperties();
+
+        try (MinaAsyncClient client = new MinaAsyncClient(host, port, tlsConfig)) {
+            client.connect();
+            var responseFuture = client.send(message, Duration.ofSeconds(3)).toCompletableFuture();
+            log.info("Send returned immediately. doneNow={}", responseFuture.isDone());
+            String response = responseFuture.get();
+            log.info("MINA response={}", response);
+        }
+    }
+}

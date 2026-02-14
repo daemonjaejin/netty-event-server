@@ -1,0 +1,72 @@
+10:35:56.869 [main] INFO  com.example.asyncnet.demo.DemoConfigUtil - TLS mode=SERVER_AUTH
+10:35:57.126 [main] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA server started on port 19192
+10:35:57.127 [main] INFO  com.example.asyncnet.demo.MinaServerMain - MINA echo server ready on port 19192
+10:35:57.128 [main] INFO  com.example.asyncnet.demo.MinaServerMain - Server will auto-stop in 8 sec
+10:35:58.632 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Adding the SSL Filter 'ssl' to the chain
+10:35:58.664 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) openend
+10:35:58.665 [NioProcessor-2] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA TLS session opened: kubernetes.docker.internal/127.0.0.1:11788
+10:35:58.727 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) received HeapBuffer@29073aa[pos=0 lim=463 cap=2048: 16 03 03 01 CA 01 00 01 C6 03 03 D5 E9 3E 07 5E]
+10:35:58.728 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive() - message HeapBuffer@29073aa[pos=0 lim=463 cap=2048: 16 03 03 01 CA 01 00 01 C6 03 03 D5 E9 3E 07 5E]
+10:35:58.728 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - source HeapBuffer@29073aa[pos=0 lim=463 cap=2048: 16 03 03 01 CA 01 00 01 C6 03 03 D5 E9 3E 07 5E]
+10:35:58.730 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - bytes-consumed 463, bytes-produced 0, status OK, handshake NEED_TASK
+10:35:58.731 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - handshake needs task, scheduling
+10:35:58.731 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] task() - executing sun.security.ssl.SSLEngineImpl$DelegatedTask@5ef889c4
+10:35:58.768 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] task() - writing handshake messages
+10:35:58.768 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake() - internal
+10:35:58.769 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - bytes-consumed 0, bytes-produced 127, status OK, handshake NEED_WRAP
+10:35:58.769 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - handshake needs wrap, fast looping
+10:35:58.770 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - bytes-consumed 0, bytes-produced 6, status OK, handshake NEED_WRAP
+10:35:58.770 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - handshake needs wrap, fast looping
+10:35:58.772 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - bytes-consumed 0, bytes-produced 1266, status OK, handshake NEED_UNWRAP
+10:35:58.772 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - result HeapBuffer@e4e28c1[pos=0 lim=1399 cap=33418: 16 03 03 00 7A 02 00 00 76 03 03 0B 46 0E B5 90]
+10:35:58.772 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - handshake needs unwrap, invoking receive
+10:35:58.772 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive() - recursion
+10:35:58.773 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - source HeapBuffer@29073aa[pos=463 lim=463 cap=2048: ]
+10:35:58.774 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) ack WriteRequest: HeapBuffer@e4e28c1[pos=0 lim=1399 cap=33418: 16 03 03 00 7A 02 00 00 76 03 03 0B 46 0E B5 90]
+10:35:58.794 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) received HeapBuffer@2c435d9[pos=0 lim=96 cap=2048: 14 03 03 00 01 01 17 03 03 00 55 FC D3 1E 4F 47]
+10:35:58.795 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive() - message HeapBuffer@2c435d9[pos=0 lim=96 cap=2048: 14 03 03 00 01 01 17 03 03 00 55 FC D3 1E 4F 47]
+10:35:58.795 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - source HeapBuffer@2c435d9[pos=0 lim=96 cap=2048: 14 03 03 00 01 01 17 03 03 00 55 FC D3 1E 4F 47]
+10:35:58.795 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - bytes-consumed 6, bytes-produced 0, status OK, handshake NEED_UNWRAP
+10:35:58.795 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - handshake needs unwrap, looping
+10:35:58.795 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - source HeapBuffer@2c435d9[pos=6 lim=96 cap=2048: 17 03 03 00 55 FC D3 1E 4F 47 1A 83 42 02 09 9A]
+10:35:58.800 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - bytes-consumed 90, bytes-produced 0, status OK, handshake NEED_WRAP
+10:35:58.800 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] receive_loop() - handshake needs wrap, invoking write
+10:35:58.800 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake() - internal
+10:35:58.800 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - bytes-consumed 0, bytes-produced 1220, status OK, handshake FINISHED
+10:35:58.801 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - result HeapBuffer@3339e75c[pos=0 lim=1220 cap=33418: 17 03 03 04 BF 4E B5 E7 D6 5A 20 59 06 28 4A 6B]
+10:35:58.801 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - handshake finished, flushing queue
+10:35:58.801 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] receive() - recursion
+10:35:58.802 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] receive_loop() - source HeapBuffer@2c435d9[pos=96 lim=96 cap=2048: ]
+10:35:58.802 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] flush() - no saved messages
+10:35:58.802 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) ack WriteRequest: HeapBuffer@3339e75c[pos=0 lim=1220 cap=33418: 17 03 03 04 BF 4E B5 E7 D6 5A 20 59 06 28 4A 6B]
+10:35:58.802 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) received HeapBuffer@3c5c10c1[pos=0 lim=93 cap=1024: 17 03 03 00 58 16 84 D1 D5 B2 85 64 0F 97 97 E7]
+10:35:58.803 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] receive() - message HeapBuffer@3c5c10c1[pos=0 lim=93 cap=1024: 17 03 03 00 58 16 84 D1 D5 B2 85 64 0F 97 97 E7]
+10:35:58.803 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] receive_loop() - source HeapBuffer@3c5c10c1[pos=0 lim=93 cap=1024: 17 03 03 00 58 16 84 D1 D5 B2 85 64 0F 97 97 E7]
+10:35:58.803 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] receive_loop() - bytes-consumed 93, bytes-produced 55, status OK, handshake NOT_HANDSHAKING
+10:35:58.803 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] receive_loop() - result HeapBuffer@77e26295[pos=0 lim=55 cap=16676: 00 00 00 33 37 63 37 36 33 31 66 33 2D 36 66 62]
+10:35:58.808 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) write WriteRequest: 7c7631f3-6fba-403d-a906-9644b185129a|ECHO:hello-mina-tls
+10:35:58.808 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] write() - source WriteRequest: 7c7631f3-6fba-403d-a906-9644b185129a|ECHO:hello-mina-tls
+10:35:58.809 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] write_user_loop() - source WriteRequest: 7c7631f3-6fba-403d-a906-9644b185129a|ECHO:hello-mina-tls
+10:35:58.809 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] write_user_loop() - bytes-consumed 60, bytes-produced 98, status OK, handshake NOT_HANDSHAKING
+10:35:58.809 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] write_user_loop() - result WriteRequest: HeapBuffer@509a57ec[pos=0 lim=98 cap=33418: 17 03 03 00 5D 5D 95 9C 2A C2 AF EC 48 80 97 57]
+10:35:58.809 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) ack WriteRequest: HeapBuffer@509a57ec[pos=0 lim=98 cap=33418: 17 03 03 00 5D 5D 95 9C 2A C2 AF EC 48 80 97 57]
+10:35:58.809 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] ack() - WriteRequest: HeapBuffer@509a57ec[pos=0 lim=98 cap=33418: 17 03 03 00 5D 5D 95 9C 2A C2 AF EC 48 80 97 57]
+10:35:58.810 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] ack() - checking to see if any messages can be flushed
+10:35:58.810 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] flush() - no saved messages
+10:35:58.814 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslFilter - SERVER: Session (0x00000001: nio socket, server, kubernetes.docker.internal/127.0.0.1:11788 => /127.0.0.1:19192) closed
+10:35:58.814 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] close() - closing session
+10:35:58.814 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=true] write_handshake() - internal
+10:35:58.814 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - bytes-consumed 0, bytes-produced 40, status CLOSED, handshake NOT_HANDSHAKING
+10:35:58.815 [NioProcessor-2] DEBUG org.apache.mina.filter.ssl.SslHandler - SSLHandlerG0@6e35b4fe[mode=server, connected=false] write_handshake_loop() - result HeapBuffer@6374c334[pos=0 lim=40 cap=33418: 17 03 03 00 23 40 B7 E3 02 62 74 E4 2D F3 A9 A0]
+10:35:58.815 [NioProcessor-2] ERROR com.example.asyncnet.mina.MinaAsyncServer - MINA server pipeline error
+org.apache.mina.core.write.WriteToClosedSessionException: null
+	at org.apache.mina.core.polling.AbstractPollingIoProcessor$Processor.clearWriteRequestQueue(AbstractPollingIoProcessor.java:1192)
+	at org.apache.mina.core.polling.AbstractPollingIoProcessor$Processor.removeNow(AbstractPollingIoProcessor.java:1153)
+	at org.apache.mina.core.polling.AbstractPollingIoProcessor$Processor.removeSessions(AbstractPollingIoProcessor.java:864)
+	at org.apache.mina.core.polling.AbstractPollingIoProcessor$Processor.run(AbstractPollingIoProcessor.java:694)
+	at org.apache.mina.util.NamePreservingRunnable.run(NamePreservingRunnable.java:64)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+10:36:05.130 [main] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA server stopped. managedSessionsBeforeDispose=0
+10:36:05.132 [Thread-0] INFO  com.example.asyncnet.mina.MinaAsyncServer - MINA server stopped. managedSessionsBeforeDispose=0
